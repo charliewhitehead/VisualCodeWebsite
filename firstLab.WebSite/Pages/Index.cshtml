@@ -1,0 +1,25 @@
+﻿@* Name: Charlie Whitehead *@
+@* Updated: May 15th *@
+@* Lab: Week 5B *@
+
+
+@page
+@using firstLab.WebSite.Components
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    @* changed the page heading and title to fit the assignment name *@
+    <h1 class="display-4">Course Project</h1>
+        @*added my name as required*@
+    <h3>Charlie Whithead</h3>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+@* 6a -- added await call and script run *@
+@(await Html.RenderComponentAsync<ProductList>(RenderMode.ServerPrerendered))
+
+<script src="_framework/blazor.server.js"></script>
